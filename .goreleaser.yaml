@@ -75,13 +75,13 @@ brews:
     # Defaults are shown.
     commit_author:
       name: goreleaserbot
-      email: release@jmoney.dev
+      email: release@jmoney.monette.io
 
     commit_msg_template: "Brew formula update for {{ .ProjectName }} version {{ .Tag }}"
 
     folder: Formula
 
-    homepage: "https://jmoney.dev/echo-server"
+    homepage: "https://jmoney.monette.io/echo-server"
 
     description: "Server that echos a request"
 
@@ -121,13 +121,13 @@ brews:
     # Defaults are shown.
     commit_author:
       name: goreleaserbot
-      email: release@jmoney.dev
+      email: release@jmoney.monette.io
 
     commit_msg_template: "Brew formula update for {{ .ProjectName }} version {{ .Tag }}"
 
     folder: Formula
 
-    homepage: "https://jmoney.dev/echo-server"
+    homepage: "https://jmoney.monette.io/echo-server"
 
     description: "Server that echos a request"
 
